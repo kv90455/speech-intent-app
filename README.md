@@ -189,8 +189,10 @@ cd /home/sima/Documents/projects/speech-intent-app
 python3 -m app --input microphone --device default
 ```
 
+### Easy Launch
+
 To activate the Neat Python environment, detect the first ALSA capture device,
-and start the app with debug level 3, run this on the DevKit from the project
+and start the app with debug level 1, run this on the DevKit from the project
 directory:
 
 ```bash
