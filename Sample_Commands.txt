@@ -1,0 +1,45 @@
+German Commands: 
+Hey James, Frontlicht an
+Hey James, Fernlicht
+Hey James, beide
+Hey James, Frontlicht aus
+Hey James, Frontlicht wechseln
+
+Hey James, Innenbeleuchtung an
+Hey James, Innenlicht aus
+Hey James, Innenlicht wechseln
+
+Hey James, Hupe
+Hey James, hupen
+Hey James, beep
+Hey James, Hupe aus
+
+Hey James, wie ist der Status?
+Hey James, wie sieht’s aus?
+
+Hey James, Reset
+Hey James, Neustart
+Hey James, Reboot
+
+
+English Commands:
+Hey James, Front light ON
+Hey James, High beam
+Hey James, Front light OFF
+Hey James, Toggle Front light 
+
+Hey James, Interior lighting ON
+Hey James, Interior lighting OFF
+Hey James, Toggle interior light 
+
+Hey James, Horn On
+Hey James, Honk
+Hey James, Beep
+Hey James, Horn OFF
+
+Hey James, What is the Status? 
+Hey James, Report me the Status? 
+
+Hey James, Reset
+Hey James, Restart
+Hey James, Reboot

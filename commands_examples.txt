@@ -1,0 +1,6 @@
+    Command	:    Intent	:       Example
+Move		: MOVE		: {Move to kitchen, Go to the garage, Navigate to the office }
+Stop		: STOP		: {Stop, Halt, Stop moving }
+Turn ON		: TURN_ON	: {Turn on the light, Switch on the fan }
+Turn OFF	: TURN_OFF	: {Turn off the fan, Swithc off the lamp }
+Set a Value	: SET_VALUE	: {Set the thermostat to 21, Set the light to 50 percent }

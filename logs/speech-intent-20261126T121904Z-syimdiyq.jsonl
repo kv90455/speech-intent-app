@@ -1,0 +1,4 @@
+{"timestamp": "2026-11-26T12:19:04.290709+00:00", "event": "launch", "input": "microphone", "debug_level": 1}
+{"timestamp": "2026-11-26T12:19:25.324307+00:00", "event": "ignored_slm", "transcription": " Hey James, wie ist der Status?", "command_text": "wie ist der Status?", "reason": "unsupported_command", "slm_time_ms": 85.145}
+{"timestamp": "2026-11-26T12:19:41.209454+00:00", "event": "command", "intent": "STATUS_SYNC", "parameters": {}, "action": "synchronize", "statuses": {"front_light": "on", "horn": "on", "interior_light": "off"}, "transcription": " Hey James, Status?", "valid": true, "source": "rule", "vad_processing_ms": 11.382, "transcription_time_ms": 200.305, "parsing_time_ms": 0.813, "slm_time_ms": "NA", "total_time_ms": 212.501}
+{"timestamp": "2026-11-26T12:19:59.317779+00:00", "event": "ignored_slm", "transcription": " Hey James, wie sieht's aus?", "command_text": "wie sieht's aus?", "reason": "unsupported_command", "slm_time_ms": 85.322}

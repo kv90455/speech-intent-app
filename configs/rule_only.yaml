@@ -1,0 +1,4 @@
+# Explicit offline mode; semantic requests will not reach an SLM.
+intent:
+  primary: rule_based
+  fallback: null

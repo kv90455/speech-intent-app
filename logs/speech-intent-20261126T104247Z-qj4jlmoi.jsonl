@@ -1,0 +1,3 @@
+{"timestamp": "2026-11-26T10:42:47.342352+00:00", "event": "launch", "input": "microphone", "debug_level": 1}
+{"timestamp": "2026-11-26T10:43:10.876815+00:00", "event": "ignored_slm", "transcription": " Hey James, hooper aus!", "command_text": "hooper aus!", "reason": "unsupported_command", "slm_time_ms": 85.795}
+{"timestamp": "2026-11-26T10:43:28.534292+00:00", "event": "command", "intent": "HORN_ON", "parameters": {"device": "speaker"}, "action": "on", "statuses": {"front_light": "on", "horn": "on", "interior_light": "off"}, "transcription": " Hey, James Hooper!", "valid": true, "source": "rule", "vad_processing_ms": 3.095, "transcription_time_ms": 240.769, "parsing_time_ms": 9.721, "slm_time_ms": "NA"}

@@ -1,0 +1,33 @@
+# Demo configuration for exercising --input file's wiring (FileAudioSource ->
+# EnergyVAD -> ASR -> Transcript) without pyneat, a model directory, or the
+# MLA -- see app/asr/mock.py. This is an explicit, opt-in developer choice
+# (asr.backend: mock), never a silent fallback from a failed real backend.
+#
+# MockASR always returns an empty transcript ("") unless driven differently
+# in code, so this config is useful for confirming the audio/VAD plumbing
+# runs end-to-end, not for meaningful transcription.
+default_language: en
+
+intent:
+  primary: rule_based
+  fallback: null
+  min_confidence: 0.8
+
+audio:
+  chunk_ms: 100
+
+vad:
+  backend: energy
+  energy_threshold: 350.0
+  padding_ms: 200
+  trailing_silence_ms: 400
+  max_segment_ms: 8000
+
+asr:
+  backend: mock
+  model: whisper-small-a16w8
+  language: auto
+  no_speech_prob_threshold: 0.6
+  avg_logprob_threshold: -1.0
+
+models_dir: /media/nvme/llima/models

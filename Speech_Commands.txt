@@ -1,0 +1,48 @@
+English: Commands
+
+–– Area ––              –– Recognized Commands – Examples ––
+Front Light	            Turn on ("front light on"), 
+                        full level ("high beam"), 
+                        turn off ("front light off"), 
+                        switch/toggle ("change front light")
+
+Interior Lighting	    Turn on ("interior lighting on"), 
+                        turn off ("interior light off"), 
+                        switch/toggle ("change interior light")
+
+Horn	                Activate ("horn" / "honk" / "beep"), stop ("horn off")
+
+Status Synchronization	Report the front light or interior lighting as already on/off; 
+                        for the front light also full level. 
+                        Examples: "synchronize front light, off" 
+                            or "synchronize interior lighting, on". 
+                        This is a status synchronization, not a switching command.
+
+Reset	                "Reset", "Restart", or "Reboot" is recognized as a reset command.
+
+
+
+
+
+German: Commands
+
+–– Bereich ––           –– Erkannte Befehle – Beispiele ––
+Frontlicht              einschalten („Frontlicht an“), 
+                        volle Stufe („Fernlicht“ / „beide“), 
+                        ausschalten („Frontlicht aus“), 
+                        umschalten („Frontlicht wechseln“)
+
+Innenbeleuchtung        einschalten („Innenbeleuchtung an“), 
+                        ausschalten („Innenlicht aus“), 
+                        umschalten („Innenlicht wechseln“)
+
+Hupe                    auslösen („Hupe“ / „hupen“ / „beep“), stoppen („Hupe aus“)
+
+Statusabgleich          Frontlicht oder Innenbeleuchtung als bereits an/aus melden; 
+                        beim Frontlicht auch volle Stufe. 
+                        Beispiele: „Frontlicht abgleichen, aus“ 
+                                oder „Innenbeleuchtung synchronisieren, an“. 
+                        Das ist ein Statusabgleich, kein Schalten.
+
+Reset                   „Reset“, „Neustart“ oder „Reboot“ wird als Reset-Befehl erkannt.
+

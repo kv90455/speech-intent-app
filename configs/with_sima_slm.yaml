@@ -1,0 +1,9 @@
+# Alternative minimal configuration with the SiMa fallback enabled.
+default_language: en
+intent:
+  primary: rule_based
+  fallback: sima
+  min_confidence: 0.8
+  slm_model: LFM2.5-1.2B-Instruct-Autoround-a16w4
+asr:
+  language: en

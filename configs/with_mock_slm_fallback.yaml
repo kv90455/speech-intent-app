@@ -1,0 +1,9 @@
+# Demo configuration proving the fallback seam (docs/design.md Section 9,
+# docs/component_map.md's FallbackIntentResolver note) with a MockSLMBackend.
+# No real SLM, no pyneat, no MLA -- see app/slm/mock.py.
+default_language: en
+
+intent:
+  primary: rule_based
+  fallback: mock_slm
+  min_confidence: 0.8

@@ -1,0 +1,2 @@
+{"timestamp": "2026-11-26T10:03:54.447590+00:00", "event": "launch", "input": "microphone", "debug_level": 1}
+{"timestamp": "2026-11-26T10:04:19.740049+00:00", "event": "command", "intent": "TURN_ON", "parameters": {"device": "front_light"}, "action": "on", "statuses": {"front_light": "on", "horn": "off", "interior_light": "off"}, "transcription": " Hey, James! Frontlicht an!", "valid": true, "source": "rule", "vad_processing_ms": 3.834, "transcription_time_ms": 257.542, "parsing_time_ms": 10.297, "slm_time_ms": "NA"}

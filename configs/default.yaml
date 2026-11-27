@@ -1,0 +1,53 @@
+# Default configuration.
+# Predefined cockpit rules run first; unmatched wake-word commands go to the
+# deployed SiMa SLM. The runtime and model directory must be installed.
+default_language: en
+
+intent:
+  primary: rule_based
+  fallback: sima
+  min_confidence: 0.8
+  slm_model: LFM2.5-1.2B-Instruct-Autoround-a16w4
+
+audio:
+  chunk_ms: 100
+
+vad:
+  backend: energy
+  energy_threshold: 350.0
+  padding_ms: 200
+  trailing_silence_ms: 400
+  max_segment_ms: 8000
+
+asr:
+  backend: sima
+  model: whisper-small-a16w8
+  language: en # {auto, en, es, fr, de, etc.}
+  no_speech_prob_threshold: 0.6
+  avg_logprob_threshold: -1.0
+
+# Fuzzy keyword biasing: corrects a mis-heard leading word (e.g. "jams",
+# "aims") to the wake word before wake-word detection runs. Set
+# fuzzy_enabled: false to require an exact "James" match only. Add known,
+# consistent mis-transcriptions to aliases (case-insensitive, matched
+# regardless of fuzzy_threshold). greetings are optional filler words
+# ("Hey James", "OK James") tolerated as a prefix before the wake word --
+# they are matched exactly, not fuzzily, and never rewritten.
+wakeword:
+  phrase: James
+  fuzzy_enabled: true
+  fuzzy_threshold: 0.6
+  aliases: []
+  greetings: [hey, heay, ok, okay, hi]
+
+# HORN_ON/HORN_STOP trigger phrases ("horn on"/"make some noise", "mute"/"horn off") are matched
+# with the same alias + fuzzy tolerance as the wake word. If your accent/ASR consistently
+# produces a specific mis-transcription (check with --debug-level 3), add it to on_aliases/
+# off_aliases rather than lowering fuzzy_threshold -- short words like "mute" have little safe
+# fuzzy margin before unrelated commands start colliding.
+horn:
+  on_aliases: []
+  off_aliases: []
+  fuzzy_threshold: 0.75
+
+models_dir: /media/nvme/llima/models
